@@ -45,7 +45,7 @@ JavaScript · TypeScript · React 18 · Next.js 15 · Tailwind CSS · shadcn/ui 
 
 ## Experience
 <!--START_EXPERIENCE-->
-# **Total Experience:** 2 years, 11 months, 22 days, 0 hours, 9 minutes
+# **Total Experience:** 2 years, 11 months, 22 days, 8 hours, 55 minutes
 <!--END_EXPERIENCE-->
 
 From Jaipur, India!!!
